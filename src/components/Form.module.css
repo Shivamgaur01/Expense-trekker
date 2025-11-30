@@ -1,0 +1,37 @@
+.formContainer{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.form_heading{
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.form{
+    margin-top: 70px;
+    
+}
+
+.form input{
+    height: 50px;
+    font-weight: 600;
+    font-size: 24px;
+    text-align: center;
+    background-color: gray;
+}
+
+.form input::placeholder{
+    color: black;
+}
+
+.form > .submit_btn{
+    height: 50px;
+    margin-left: 20%;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 24px;
+    text-align: center;
+    background-color: gray;
+}
